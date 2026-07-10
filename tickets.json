@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Login page broken on Safari",
+    "status": "open",
+    "assignee": "Sam",
+    "days_idle": 4,
+    "priority": "high"
+  },
+  {
+    "id": 2,
+    "title": "Update pricing page copy",
+    "status": "open",
+    "assignee": "Priya",
+    "days_idle": 1,
+    "priority": "low"
+  },
+  {
+    "id": 3,
+    "title": "API timeout on checkout",
+    "status": "blocked",
+    "assignee": "Sam",
+    "days_idle": 6,
+    "priority": "high"
+  },
+  {
+    "id": 4,
+    "title": "Add dark mode toggle",
+    "status": "open",
+    "assignee": "Jordan",
+    "days_idle": 2,
+    "priority": "medium"
+  },
+  {
+    "id": 5,
+    "title": "Fix broken image links in docs",
+    "status": "resolved",
+    "assignee": "Priya",
+    "days_idle": 0,
+    "priority": "low"
+  }
+]
